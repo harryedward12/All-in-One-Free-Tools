@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="N7gwgnuzzUGDozFi0lF8zkOod152rJ9OsdZFPMvMhjE" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Tools Platform</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b1120;
+    color:#ffffff;
+    line-height:1.7;
+}
+
+/* HERO SECTION */
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#7c3aed,#06b6d4);
+    padding:120px 20px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(255,255,255,0.06);
+    border-radius:50%;
+    top:-200px;
+    right:-150px;
+}
+
+.hero::after{
+    content:'';
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(255,255,255,0.04);
+    border-radius:50%;
+    bottom:-180px;
+    left:-100px;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:18px;
+    color:#e2e8f0;
+    margin-bottom:35px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:16px 40px;
+    background:#fff;
+    color:#2563eb;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.hero-btn:hover{
+    transform:translateY(-5px);
+    background:#f8fafc;
+}
+
+/* GENERAL */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#cbd5e1;
+    max-width:750px;
+    margin:auto;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111827;
+    padding:35px;
+    border-radius:24px;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.06);
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#1e293b;
+}
+
+.card h3{
+    font-size:26px;
+    margin-bottom:15px;
+    color:#60a5fa;
+}
+
+.card p{
+    color:#d1d5db;
+    margin-bottom:20px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card ul li{
+    margin-bottom:10px;
+    color:#f1f5f9;
+}
+
+/* TABLE */
+
+.table-wrapper{
+    overflow-x:auto;
+    margin-top:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#111827;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+table th{
+    background:#2563eb;
+    color:#fff;
+    padding:18px;
+    text-align:left;
+}
+
+table td{
+    padding:18px;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    color:#e5e7eb;
+}
+
+table tr:hover{
+    background:#1e293b;
+}
+
+/* FEATURES */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.feature-box{
+    background:#111827;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.feature-box:hover{
+    transform:scale(1.05);
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+.feature-box h4{
+    margin-bottom:12px;
+    font-size:22px;
+}
+
+/* CTA */
+
+.cta{
+    background:linear-gradient(135deg,#7c3aed,#2563eb);
+    padding:80px 40px;
+    border-radius:30px;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:46px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#e2e8f0;
+    max-width:700px;
+    margin:auto;
+}
+
+.cta-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:16px 38px;
+    background:#fff;
+    color:#2563eb;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.cta-btn:hover{
+    transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    padding:35px;
+    text-align:center;
+    margin-top:80px;
+}
+
+footer p{
+    color:#94a3b8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+.section-title h2{
+    font-size:32px;
+}
+
+.cta h2{
+    font-size:34px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Best Free Online Tools Platform</h1>
+
+
+<a href="#" class="hero-btn">Explore Tools</a>
+
+</div>
+
+</section>
+
+<!-- WHY IMPORTANT -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Why Online Tools Platforms Matter</h2>
+
+<p>
+Modern online utility platforms help users complete digital tasks quickly
+without downloading software or using complex applications.<a href="https://toolesh.com/">https://toolesh.com/</a>
+</p>
+
+</div>
+
+<div class="features">
+
+<div class="feature-box">
+<h4>No Installation</h4>
+<p>Use tools instantly without downloading software.</p>
+</div>
+
+<div class="feature-box">
+<h4>Fast & Secure</h4>
+<p>Enjoy smooth performance and secure browser-based tools.</p>
+</div>
+
+<div class="feature-box">
+<h4>Mobile Friendly</h4>
+<p>Access tools on smartphones, tablets, and desktops.</p>
+</div>
+
+<div class="feature-box">
+<h4>100% Free</h4>
+<p>All essential online tools are available free of cost.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TOOL CATEGORIES -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Popular Tool Categories</h2>
+
+<p>
+Explore useful categories designed for creators, developers,
+students, freelancers, and businesses.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Writing Tools</h3>
+
+<p>
+Create engaging content and improve your social media presence.
+</p>
+
+<ul>
+<li>Word Counter</li>
+<li>Blog Title Generator</li>
+<li>AI Writing Assistant</li>
+<li>Caption Generator</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Security Tools</h3>
+
+<p>
+Protect personal information and improve online privacy easily.
+</p>
+
+<ul>
+<li>Password Generator</li>
+<li>Temporary Email</li>
+<li>Username Generator</li>
+<li>Text Encoder</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Downloader Tools</h3>
+
+<p>
+Download videos, images, and documents in high quality.
+</p>
+
+<ul>
+<li>Video Downloader</li>
+<li>Image Downloader</li>
+<li>Audio Converter</li>
+<li>PDF Downloader</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Developer Tools</h3>
+
+<p>
+Useful web utilities for designers and developers.
+</p>
+
+<ul>
+<li>RGB to HEX Converter</li>
+<li>Website Speed Checker</li>
+<li>Keyboard Tester</li>
+<li>JSON Formatter</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TABLE -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Most Popular Online Tools</h2>
+
+<p>
+These tools are widely used for productivity and digital tasks.
+</p>
+
+</div>
+
+<div class="table-wrapper">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Tool Name</th>
+<th>Function</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Word Counter</td>
+<td>Count words and characters instantly.</td>
+</tr>
+
+<tr>
+<td>Video Downloader</td>
+<td>Download online videos quickly.</td>
+</tr>
+
+<tr>
+<td>RGB to HEX Converter</td>
+<td>Convert color values for web design.</td>
+</tr>
+
+<tr>
+<td>Barcode Generator</td>
+<td>Create business barcodes easily.</td>
+</tr>
+
+<tr>
+<td>JSON Formatter</td>
+<td>Format and validate JSON data.</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BUSINESS SECTION -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Productivity Tools for Businesses</h2>
+
+<p>
+Smart utilities designed to simplify workflow management and save time.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Invoice Generator</h3>
+<p>Create professional invoices for clients and businesses.</p>
+</div>
+
+<div class="card">
+<h3>QR Code Generator</h3>
+<p>Generate custom QR codes instantly for websites and products.</p>
+</div>
+
+<div class="card">
+<h3>Business Name Generator</h3>
+<p>Find creative and unique names for your startup or company.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section>
+
+<div class="container">
+
+<div class="cta">
+
+<h2>Boost Your Productivity Today</h2>
+
+<p>
+Use fast, secure, and reliable online tools to simplify your daily tasks
+and improve workflow efficiency.
+</p>
+
+<a href="#" class="cta-btn">Get Started</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Free Online Tools Platform | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
